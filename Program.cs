@@ -10,6 +10,9 @@ namespace GestioneFile
     {
         static void Main(string[] args)
         {
+            
+        
+            
         }
     }
 }
